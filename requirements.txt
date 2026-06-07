@@ -1,0 +1,5 @@
+greenlet==3.5.1
+playwright==1.60.0
+pyee==13.0.1
+sofascore_wrapper==1.1.1
+typing_extensions==4.15.0
