@@ -1,0 +1,1058 @@
+{
+    "Algeria": {
+        "formation": "4-2-3-1",
+        "GK": [
+            "Zidane"
+        ],
+        "DEF": [
+            "Belghali",
+            "Belaid",
+            "Bensebaini",
+            "Ait-Nouri"
+        ],
+        "MID": [
+            "Zerrouki",
+            "Boudaoui"
+        ],
+        "FWD": [
+            "Mahrez",
+            "Aouar",
+            "Chaibi",
+            "Gouiri"
+        ]
+    },
+    "Saudi Arabia": {
+        "formation": "4-3-3",
+        "GK": [
+            "Al-Aqidi"
+        ],
+        "DEF": [
+            "Boushal",
+            "Tambakti",
+            "Al-Amri",
+            "Al-Harbi"
+        ],
+        "MID": [
+            "Kanno",
+            "Al-Khaibari",
+            "N. Al-Dawsari"
+        ],
+        "FWD": [
+            "Mandash",
+            "Al-Buraikan",
+            "S. Al-Dawsari"
+        ]
+    },
+    "Argentina": {
+        "formation": "4-3-3",
+        "GK": [
+            "Martinez"
+        ],
+        "DEF": [
+            "Molina",
+            "Otamendi",
+            "Romero",
+            "Tagliafico"
+        ],
+        "MID": [
+            "Mac Allister",
+            "Paredes",
+            "Fernandez"
+        ],
+        "FWD": [
+            "Messi",
+            "Alvarez",
+            "Almada"
+        ]
+    },
+    "Australia": {
+        "formation": "5-4-1",
+        "GK": [
+            "Ryan"
+        ],
+        "DEF": [
+            "Italiano",
+            "Degenek",
+            "Souttar",
+            "Circati",
+            "Bos"
+        ],
+        "MID": [
+            "Metcalfe",
+            "Devlin",
+            "O'Neill",
+            "Irankunda"
+        ],
+        "FWD": [
+            "Touré"
+        ]
+    },
+    "Austria": {
+        "formation": "4-2-3-1",
+        "GK": [
+            "A. Schlager"
+        ],
+        "DEF": [
+            "Laimer",
+            "Lienhart",
+            "Alaba",
+            "Mwene"
+        ],
+        "MID": [
+            "X. Schlager",
+            "Seiwald",
+            "Wimmer",
+            "Baumgartner",
+            "Sabitzer"
+        ],
+        "FWD": [
+            "Arnautovic"
+        ]
+    },
+    "Belgium": {
+        "formation": "4-2-3-1",
+        "GK": [
+            "Courtois"
+        ],
+        "DEF": [
+            "Castagne",
+            "Debast",
+            "Theate",
+            "De Cuyper"
+        ],
+        "MID": [
+            "Tielemans",
+            "Onana",
+            "Doku",
+            "De Bruyne",
+            "Trossard"
+        ],
+        "FWD": [
+            "De Ketelaere"
+        ]
+    },
+    "Brazil": {
+        "formation": "4-4-2",
+        "GK": [
+            "Alisson"
+        ],
+        "DEF": [
+            "Wesley",
+            "Marquinhos",
+            "Gabriel",
+            "Douglas Santos"
+        ],
+        "MID": [
+            "Luis Henrique",
+            "Casemiro",
+            "Bruno Guimaraes",
+            "Raphinha"
+        ],
+        "FWD": [
+            "Vinicius",
+            "Cunha"
+        ]
+    },
+    "Canada": {
+        "formation": "4-4-2",
+        "GK": [
+            "Crepeau"
+        ],
+        "DEF": [
+            "Sigur",
+            "Bombito",
+            "Jones",
+            "Laryea"
+        ],
+        "MID": [
+            "Buchanan",
+            "Koné",
+            "Eustaquio",
+            "Davies"
+        ],
+        "FWD": [
+            "Oluwaseyi",
+            "David"
+        ]
+    },
+    "Cape Verde": {
+        "formation": "4-2-3-1",
+        "GK": [
+            "Voziha"
+        ],
+        "DEF": [
+            "Moreira",
+            "Lopes",
+            "Borges",
+            "Lopes Cabral"
+        ],
+        "MID": [
+            "Lenini",
+            "Duarte",
+            "Rodrigues",
+            "Monteiro",
+            "Cabral"
+        ],
+        "FWD": [
+            "Livramento"
+        ]
+    },
+    "Colombia": {
+        "formation": "4-2-3-1",
+        "GK": [
+            "Montero"
+        ],
+        "DEF": [
+            "Munoz",
+            "Sanchez",
+            "Mina",
+            "Mojica"
+        ],
+        "MID": [
+            "Lerma",
+            "Rios"
+        ],
+        "FWD": [
+            "Arias",
+            "James",
+            "Diaz",
+            "Suarez"
+        ]
+    },
+    "South Korea": {
+        "formation": "4-2-3-1",
+        "GK": [
+            "Seung-gyu Kim"
+        ],
+        "DEF": [
+            "Seol",
+            "Min-jae Kim",
+            "Han-beom Lee",
+            "Tae-seok Lee"
+        ],
+        "MID": [
+            "Wang",
+            "Castrop",
+            "Kang-in Lee",
+            "Jae-sung Lee",
+            "Bae"
+        ],
+        "FWD": [
+            "Son"
+        ]
+    },
+    "Ivory Coast": {
+        "formation": "4-3-3",
+        "GK": [
+            "Fofana"
+        ],
+        "DEF": [
+            "Doué",
+            "Koussonou",
+            "Ndicka",
+            "Konan"
+        ],
+        "MID": [
+            "Kessié",
+            "Sangaré",
+            "Oulai"
+        ],
+        "FWD": [
+            "Pepé",
+            "Guessand",
+            "Diomandé"
+        ]
+    },
+    "Curacao": {
+        "formation": "4-3-3",
+        "GK": [
+            "Room"
+        ],
+        "DEF": [
+            "Sambo",
+            "Van Ejma",
+            "Obispo",
+            "Floranus"
+        ],
+        "MID": [
+            "J. Bacuna",
+            "Comenancia",
+            "L. Bacuna"
+        ],
+        "FWD": [
+            "Chong",
+            "Locadia",
+            "Gorré"
+        ]
+    },
+    "Croatia": {
+        "formation": "4-2-3-1",
+        "GK": [
+            "Livakovic"
+        ],
+        "DEF": [
+            "Stanisic",
+            "Sutalo",
+            "Caleta-Car",
+            "Gvardiol"
+        ],
+        "MID": [
+            "Sucic",
+            "Modric"
+        ],
+        "FWD": [
+            "Pasalic",
+            "Kramaric",
+            "Perisic",
+            "Budimir"
+        ]
+    },
+    "Ecuador": {
+        "formation": "4-3-3",
+        "GK": [
+            "Galindez"
+        ],
+        "DEF": [
+            "Preciado",
+            "Ordonez",
+            "Pacho",
+            "HIncapié"
+        ],
+        "MID": [
+            "Vite",
+            "Caicedo",
+            "Castillo"
+        ],
+        "FWD": [
+            "Yeboah",
+            "Valencia",
+            "Angulo"
+        ]
+    },
+    "Egypt": {
+        "formation": "3-4-1-2",
+        "GK": [
+            "El Shenawy"
+        ],
+        "DEF": [
+            "Ibrahim",
+            "Abdelmaguif",
+            "Rabia"
+        ],
+        "MID": [
+            "Hany",
+            "Ateya",
+            "Lasheen",
+            "Fatouh",
+            "Ashour"
+        ],
+        "FWD": [
+            "Salah",
+            "Marmoush"
+        ]
+    },
+    "France": {
+        "formation": "4-2-3-1",
+        "GK": [
+            "Maignan"
+        ],
+        "DEF": [
+            "Koundé",
+            "Saliba",
+            "Upamecano",
+            "Hernandez"
+        ],
+        "MID": [
+            "Rabiot",
+            "Tchouameni",
+            "Dembelé",
+            "Olise",
+            "Doué"
+        ],
+        "FWD": [
+            "Mbappé"
+        ]
+    },
+    "Germany": {
+        "formation": "4-2-3-1",
+        "GK": [
+            "Neuer"
+        ],
+        "DEF": [
+            "Kimmich",
+            "Tah",
+            "Schlotterbeck",
+            "Raum"
+        ],
+        "MID": [
+            "Pavlovic",
+            "Goreztka",
+            "Sané",
+            "Musiala",
+            "Wirtz"
+        ],
+        "FWD": [
+            "Havertz"
+        ]
+    },
+    "Ghana": {
+        "formation": "3-4-3",
+        "GK": [
+            "Asare"
+        ],
+        "DEF": [
+            "Adjetei",
+            "Seidu",
+            "Oppong"
+        ],
+        "MID": [
+            "Yirenkyi",
+            "Sibo",
+            "Partey",
+            "Mensah"
+        ],
+        "FWD": [
+            "Sulemana",
+            "Semenyo",
+            "Ayew"
+        ]
+    },
+    "Japan": {
+        "formation": "3-4-2-1",
+        "GK": [
+            "Suzuki"
+        ],
+        "DEF": [
+            "Tomiyasu",
+            "Taniguchi",
+            "Itakura"
+        ],
+        "MID": [
+            "Doan",
+            "Endo",
+            "Tanaka",
+            "Nakamura",
+            "Kubo",
+            "Ito"
+        ],
+        "FWD": [
+            "Ueda"
+        ]
+    },
+    "Jordan": {
+        "formation": "3-4-3",
+        "GK": [
+            "Abulaila"
+        ],
+        "DEF": [
+            "Abu Dahab",
+            "Nasib",
+            "Al-Arab"
+        ],
+        "MID": [
+            "Haddad",
+            "Al-Rawahbdeh",
+            "Al-Rashdan",
+            "Abu Taha"
+        ],
+        "FWD": [
+            "Tamari",
+            "Olwan",
+            "Al-Mardi"
+        ]
+    },
+    "Haiti": {
+        "formation": "4-3-3",
+        "GK": [
+            "Placide"
+        ],
+        "DEF": [
+            "Arcus",
+            "Adé",
+            "Duverne",
+            "Expérience"
+        ],
+        "MID": [
+            "Deedson",
+            "Bellegarde",
+            "Pierre"
+        ],
+        "FWD": [
+            "Isidor",
+            "Nazon",
+            "Providence"
+        ]
+    },
+    "England": {
+        "formation": "4-2-3-1",
+        "GK": [
+            "Pickford"
+        ],
+        "DEF": [
+            "James",
+            "Guehi",
+            "Konsa",
+            "O'Reilly"
+        ],
+        "MID": [
+            "Anderson",
+            "Rice",
+            "Saka",
+            "Bellingham",
+            "Eze"
+        ],
+        "FWD": [
+            "Kane"
+        ]
+    },
+    "Iran": {
+        "formation": "4-2-3-1",
+        "GK": [
+            "Beyranvand"
+        ],
+        "DEF": [
+            "Yousefi",
+            "Kanaani",
+            "Khalilzadeh",
+            "Mohammadi"
+        ],
+        "MID": [
+            "Ezatolahi",
+            "Ghoddos",
+            "Jahanbakhsh",
+            "Ghayedi",
+            "Mohebi"
+        ],
+        "FWD": [
+            "Taremi"
+        ]
+    },
+    "Iraq": {
+        "formation": "4-2-3-1",
+        "GK": [
+            "Hassan"
+        ],
+        "DEF": [
+            "Hussein Ali",
+            "Sulaka",
+            "Tahseen",
+            "Doski"
+        ],
+        "MID": [
+            "Al-Ammari",
+            "Bayesh",
+            "Ali Jasim",
+            "Iqbal",
+            "Amyn"
+        ],
+        "FWD": [
+            "Aymen Hussein"
+        ]
+    },
+    "Morocco": {
+        "formation": "4-2-3-1",
+        "GK": [
+            "Bono"
+        ],
+        "DEF": [
+            "Hakimi",
+            "Diop",
+            "Aguerd",
+            "Salah-Eddine"
+        ],
+        "MID": [
+            "Ounahi",
+            "El Aynaoui",
+            "Brahim Diaz",
+            "Saibari",
+            "Talbi"
+        ],
+        "FWD": [
+            "El Kaabi"
+        ]
+    },
+    "Mexico": {
+        "formation": "4-3-3",
+        "GK": [
+            "Rangel"
+        ],
+        "DEF": [
+            "Sanchez",
+            "Montes",
+            "Vasquez",
+            "Gallardo"
+        ],
+        "MID": [
+            "Pineda",
+            "Alvarez",
+            "Fidalgo"
+        ],
+        "FWD": [
+            "Vega",
+            "Jimenez",
+            "Quinones"
+        ]
+    },
+    "Norway": {
+        "formation": "4-3-3",
+        "GK": [
+            "Nyland"
+        ],
+        "DEF": [
+            "Ryerson",
+            "Heggem",
+            "Ostigard",
+            "Wolfe"
+        ],
+        "MID": [
+            "Thorstvedt",
+            "Berg",
+            "Berge"
+        ],
+        "FWD": [
+            "Sorloth",
+            "Haaland",
+            "Nusa"
+        ]
+    },
+    "New Zealand": {
+        "formation": "4-2-3-1",
+        "GK": [
+            "Crocombe"
+        ],
+        "DEF": [
+            "Payne",
+            "Bindon",
+            "Boxall",
+            "Cacace"
+        ],
+        "MID": [
+            "Samenic",
+            "Bell",
+            "McCowatt",
+            "Singh",
+            "Garbett"
+        ],
+        "FWD": [
+            "Wood"
+        ]
+    },
+    "Netherlands": {
+        "formation": "4-2-3-1",
+        "GK": [
+            "Verbruggen"
+        ],
+        "DEF": [
+            "Dumfries",
+            "Van Dijk",
+            "Aké",
+            "Van de Ven"
+        ],
+        "MID": [
+            "De Jong",
+            "Gravenberch",
+            "Malen",
+            "Reijnders",
+            "Gakpo"
+        ],
+        "FWD": [
+            "Depay"
+        ]
+    },
+    "Panama": {
+        "formation": "3-4-2-1",
+        "GK": [
+            "Mosquera"
+        ],
+        "DEF": [
+            "Farina",
+            "Andrade",
+            "Cordoba"
+        ],
+        "MID": [
+            "Murillo",
+            "Carrasquilla",
+            "Godoy",
+            "Davis",
+            "Barcenas",
+            "Diaz"
+        ],
+        "FWD": [
+            "Fajardo"
+        ]
+    },
+    "Paraguay": {
+        "formation": "4-4-2",
+        "GK": [
+            "Gill"
+        ],
+        "DEF": [
+            "Caceres",
+            "G. Gomez",
+            "Alderete",
+            "Alonso"
+        ],
+        "MID": [
+            "D. Gomez",
+            "Ojeda",
+            "Bobadilla",
+            "Almiron"
+        ],
+        "FWD": [
+            "Enciso",
+            "Avalos"
+        ]
+    },
+    "Portugal": {
+        "formation": "4-3-3",
+        "GK": [
+            "Costa"
+        ],
+        "DEF": [
+            "Cancelo",
+            "Ruben Dias",
+            "Inacio",
+            "Nuno Mendes"
+        ],
+        "MID": [
+            "Joao Neves",
+            "Vitinha",
+            "Bruno Fernandes"
+        ],
+        "FWD": [
+            "Bernardo Silva",
+            "Cristiano Ronaldo",
+            "Joao Felix"
+        ]
+    },
+    "Qatar": {
+        "formation": "4-3-3",
+        "GK": [
+            "Barsham"
+        ],
+        "DEF": [
+            "Al-Oui",
+            "Khoukhi",
+            "Pedro Miguel",
+            "Al-Amin"
+        ],
+        "MID": [
+            "Boudiaf",
+            "Fathy",
+            "Laye"
+        ],
+        "FWD": [
+            "Edmilson Junior",
+            "Almoez Ali",
+            "Afif"
+        ]
+    },
+    "Czech Republic": {
+        "formation": "3-4-2-1",
+        "GK": [
+            "Hornicek"
+        ],
+        "DEF": [
+            "Chaloupek",
+            "Hranac",
+            "Krejci"
+        ],
+        "MID": [
+            "Zeleny",
+            "Soucek",
+            "Darida",
+            "Coufal",
+            "Provod",
+            "Sulc"
+        ],
+        "FWD": [
+            "Schick"
+        ]
+    },
+    "Scotland": {
+        "formation": "4-1-4-1",
+        "GK": [
+            "Gordon"
+        ],
+        "DEF": [
+            "Hickey",
+            "Hanley",
+            "McKenna",
+            "Robertson"
+        ],
+        "MID": [
+            "Ferguson",
+            "Gannon-Doak",
+            "Christie",
+            "McTominay",
+            "McGinn"
+        ],
+        "FWD": [
+            "Adams"
+        ]
+    },
+    "Spain": {
+        "formation": "4-3-3",
+        "GK": [
+            "Simon"
+        ],
+        "DEF": [
+            "Llorente",
+            "Cubarsì",
+            "Laporte",
+            "Cucurella"
+        ],
+        "MID": [
+            "Pedri",
+            "Rodri",
+            "Fabian Ruiz"
+        ],
+        "FWD": [
+            "Yamal",
+            "Oyarzabal",
+            "N. Williams"
+        ]
+    },
+    "United States": {
+        "formation": "4-3-3",
+        "GK": [
+            "Freese"
+        ],
+        "DEF": [
+            "Freeman",
+            "Richards",
+            "Trusty",
+            "Antonee Robinson"
+        ],
+        "MID": [
+            "McKennie",
+            "Berhalter",
+            "Adams"
+        ],
+        "FWD": [
+            "Weah",
+            "Balogun",
+            "Pulisic"
+        ]
+    },
+    "South Africa": {
+        "formation": "4-2-3-1",
+        "GK": [
+            "Williams"
+        ],
+        "DEF": [
+            "Mudau",
+            "Sibisi",
+            "Ndamane",
+            "Modiba"
+        ],
+        "MID": [
+            "Sithole",
+            "Mokoena",
+            "Apollis",
+            "Zwane",
+            "Mofokeng"
+        ],
+        "FWD": [
+            "Foster"
+        ]
+    },
+    "Sweden": {
+        "formation": "3-4-2-1",
+        "GK": [
+            "Nordfeldt"
+        ],
+        "DEF": [
+            "Starfelt",
+            "Lagerbielke",
+            "Lindelof"
+        ],
+        "MID": [
+            "Svensson",
+            "Karlstrom",
+            "Ayari",
+            "Gudmundsson",
+            "Nygren",
+            "Elanga"
+        ],
+        "FWD": [
+            "Gyokeres"
+        ]
+    },
+    "Tunisia": {
+        "formation": "4-3-3",
+        "GK": [
+            "Dahmen"
+        ],
+        "DEF": [
+            "Valery",
+            "Bronn",
+            "Talbi",
+            "Abdi"
+        ],
+        "MID": [
+            "Gharbi",
+            "Skhiri",
+            "Hannibal"
+        ],
+        "FWD": [
+            "Achouri",
+            "Mastouri",
+            "Tounekti"
+        ]
+    },
+    "Turkey": {
+        "formation": "3-4-2-1",
+        "GK": [
+            "Cakir"
+        ],
+        "DEF": [
+            "Demiral",
+            "Kabak",
+            "Bardakci"
+        ],
+        "MID": [
+            "Celik",
+            "Calhanoglu",
+            "Kokcu",
+            "Ozer",
+            "Guler",
+            "Yildiz"
+        ],
+        "FWD": [
+            "Akturkoglu"
+        ]
+    },
+    "Uruguay": {
+        "formation": "4-3-3",
+        "GK": [
+            "Rochet"
+        ],
+        "DEF": [
+            "Valera",
+            "Gimenez",
+            "Araujo",
+            "Olivera"
+        ],
+        "MID": [
+            "Valverde",
+            "Ugarte",
+            "Bentancur"
+        ],
+        "FWD": [
+            "Canobbio",
+            "Nunez",
+            "Rodriguez"
+        ]
+    },
+    "Uzbekistan": {
+        "formation": "3-4-2-1",
+        "GK": [
+            "Nematov"
+        ],
+        "DEF": [
+            "Abdullaev",
+            "Ashurmatov",
+            "Khusanov"
+        ],
+        "MID": [
+            "Sayfiev",
+            "Shukurov",
+            "Khamrobekov",
+            "Nasrullaev",
+            "Ganiev",
+            "Urunov"
+        ],
+        "FWD": [
+            "Shomurodov"
+        ]
+    },
+    "Senegal": {
+        "formation": "4-2-3-1",
+        "GK": [
+            "Mendy"
+        ],
+        "DEF": [
+            "Diatta",
+            "Koulibaly",
+            "Niakhaté",
+            "Jakobs"
+        ],
+        "MID": [
+            "Idrissa Gueye",
+            "Pape Gueye",
+            "Ismaila Sarr",
+            "Iliman Ndiaye",
+            "Mané"
+        ],
+        "FWD": [
+            "Jackson"
+        ]
+    },
+    "Switzerland": {
+        "formation": "4-3-3",
+        "GK": [
+            "Kobel"
+        ],
+        "DEF": [
+            "Widmer",
+            "Akanji",
+            "Elvedi",
+            "Rodriguez"
+        ],
+        "MID": [
+            "Freuler",
+            "Xhaka",
+            "Rieder"
+        ],
+        "FWD": [
+            "Ndoye",
+            "Embolo",
+            "Vargas"
+        ]
+    },
+    "Bosnia and Herzegovina": {
+        "formation": "4-4-2",
+        "GK": [
+            "Vasilj"
+        ],
+        "DEF": [
+            "Dedic",
+            "Katic",
+            "Muharemovic",
+            "Kolasinac"
+        ],
+        "MID": [
+            "Bajraktarevic",
+            "Sunjic",
+            "Tahirovic",
+            "Memic"
+        ],
+        "FWD": [
+            "Demirovic",
+            "Dzeko"
+        ]
+    },
+    "Congo DR": {
+        "formation": "4-2-3-1",
+        "GK": [
+            "Mpasi"
+        ],
+        "DEF": [
+            "Wan-Bissaka",
+            "Mbemba",
+            "Tuanzebe",
+            "Masuaku"
+        ],
+        "MID": [
+            "Pickel",
+            "Moutoussamy",
+            "Bongonda",
+            "Kakuta",
+            "Wissa"
+        ],
+        "FWD": [
+            "Bakambu"
+        ]
+    }
+}
