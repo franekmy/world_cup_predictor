@@ -18,6 +18,7 @@ import json
 from sofascore_wrapper.api import SofascoreAPI
 from sofascore_wrapper.search import Search
 from sofascore_wrapper.player import Player
+from sofascore_wrapper.match import Match
 
 
 async def main():
@@ -46,5 +47,5 @@ async def main():
         await api.close()
 
 
-if __name__ == "__main__":
-    asyncio.run(main())
+#if __name__ == "__main__":
+#    asyncio.run(main())
