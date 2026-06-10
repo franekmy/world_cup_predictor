@@ -10,7 +10,7 @@ async def main():
     api = SofascoreAPI()
 
     try:
-        search = Search(api, search_string="Lionel Messi")
+        search = Search(api, search_string="Musiala")
         result = await search.search_all()
 
         if not result.get("results"):
