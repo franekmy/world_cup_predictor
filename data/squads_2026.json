@@ -12,12 +12,12 @@
         ],
         "MID": [
             "Zerrouki",
-            "Boudaoui"
-        ],
-        "FWD": [
+            "Boudaoui",
             "Mahrez",
             "Aouar",
-            "Chaibi",
+            "Chaibi"
+        ],
+        "FWD": [
             "Gouiri"
         ]
     },
@@ -210,12 +210,12 @@
         ],
         "MID": [
             "Lerma",
-            "Rios"
-        ],
-        "FWD": [
+            "Rios",
             "Arias",
             "James",
-            "Diaz",
+            "Diaz"
+        ],
+        "FWD": [
             "Suarez"
         ]
     },
@@ -298,12 +298,12 @@
         ],
         "MID": [
             "Sucic",
-            "Modric"
-        ],
-        "FWD": [
+            "Modric",
             "Pasalic",
             "Kramaric",
-            "Perisic",
+            "Perisic"
+        ],
+        "FWD": [
             "Budimir"
         ]
     },
@@ -316,7 +316,7 @@
             "Preciado",
             "Ordonez",
             "Pacho",
-            "HIncapié"
+            "Hincapié"
         ],
         "MID": [
             "Vite",
