@@ -1,13 +1,20 @@
 import asyncio
 import json
+import sys
 import unicodedata
 from pathlib import Path
 from typing import Any
+
+if __package__ is None or __package__ == "":
+    sys.path.append(str(Path(__file__).resolve().parents[2]))
 
 from sofascore_wrapper.api import SofascoreAPI
 from sofascore_wrapper.search import Search
 from sofascore_wrapper.match import Match
 from sofascore_wrapper.player import Player
+import numpy as np
+
+from app.model.goals_model import predict_match_from_ratings
 
 
 class SofaScoreClient:
@@ -62,6 +69,12 @@ class SofaScoreClient:
 
     async def close(self) -> None:
         await self.api.close()
+
+    async def reset_api_session(self) -> None:
+        try:
+            await self.api.close()
+        finally:
+            self.api = SofascoreAPI()
 
     async def search_match(
         self,
@@ -143,8 +156,21 @@ class SofaScoreClient:
         country: str,
     ) -> dict[str, Any] | None:
         last_name = self.get_last_name(player_name)
-        search = Search(self.api, search_string=last_name)
-        data = await search.search_all()
+        data: dict[str, Any] | None = None
+
+        for attempt in range(2):
+            try:
+                search = Search(self.api, search_string=last_name)
+                data = await search.search_all()
+                break
+            except Exception as error:
+                if attempt == 0 and self.is_sofascore_connection_error(error):
+                    await self.reset_api_session()
+                    continue
+                raise
+
+        if data is None:
+            return None
 
         candidates = [
             item["entity"]
@@ -171,7 +197,16 @@ class SofaScoreClient:
         if player is None or player.get("id") is None:
             return None, None
 
-        attributes = await self.get_player_attributes(player["id"])
+        for attempt in range(2):
+            try:
+                attributes = await self.get_player_attributes(player["id"])
+                break
+            except Exception as error:
+                if attempt == 0 and self.is_sofascore_connection_error(error):
+                    await self.reset_api_session()
+                    continue
+                raise
+
         return player, attributes
 
     async def mean_rating_def(
@@ -214,6 +249,58 @@ class SofaScoreClient:
             },
         }
 
+    async def predict_match(
+        self,
+        home_country: str,
+        away_country: str,
+        max_goals: int = 7,
+    ) -> dict[str, Any]:
+        squads = self.load_predicted_squads()
+        self._get_country_squad(home_country, squads)
+        self._get_country_squad(away_country, squads)
+
+        defensive = await self.mean_rating_def(home_country, away_country)
+        attacking = await self.mean_rating_attack(home_country, away_country)
+
+        ratings = {
+            "home_attack_rating": attacking["home_attack_rating"],
+            "home_def_rating": defensive["home_def_rating"],
+            "away_attack_rating": attacking["away_attack_rating"],
+            "away_def_rating": defensive["away_def_rating"],
+        }
+        missing_ratings = [
+            rating_name
+            for rating_name, rating_value in ratings.items()
+            if rating_value is None
+        ]
+        if missing_ratings:
+            missing = ", ".join(missing_ratings)
+            diagnostics = {
+                "defensive": defensive,
+                "attacking": attacking,
+            }
+            raise ValueError(
+                "Could not predict match because player attributes could not "
+                f"be resolved for: {missing}. Diagnostics: "
+                f"{json.dumps(diagnostics, ensure_ascii=False)}"
+            )
+
+        prediction = predict_match_from_ratings(
+            home_country=home_country,
+            away_country=away_country,
+            home_attack_rating=ratings["home_attack_rating"],
+            home_def_rating=ratings["home_def_rating"],
+            away_attack_rating=ratings["away_attack_rating"],
+            away_def_rating=ratings["away_def_rating"],
+            max_goals=max_goals,
+        )
+        prediction["diagnostics"] = {
+            "defensive": defensive,
+            "attacking": attacking,
+        }
+
+        return prediction
+
     async def get_position_attribute_values(
         self,
         country: str,
@@ -241,7 +328,7 @@ class SofaScoreClient:
                 if overview is None:
                     players_missing.append(
                         f"{player_name} | matched {player.get('name')} "
-                        f"({player.get('id')}) but no playerAttributeOverviews"
+                        f"({player.get('id')}) but no current attribute overview"
                     )
                     continue
 
@@ -264,12 +351,18 @@ class SofaScoreClient:
                 )
 
             except Exception as error:
+                if self.is_sofascore_connection_error(error):
+                    raise RuntimeError(
+                        "SofaScore request failed before player attributes could "
+                        f"be resolved: {type(error).__name__}: {error}"
+                    ) from error
+
                 players_missing.append(
                     f"{player_name} | ERROR: {type(error).__name__}: {error}"
                 )
 
             finally:
-                await asyncio.sleep(1.0)
+                await asyncio.sleep(np.random.uniform(0.1, 1.0))
 
         return values, players_used, players_missing
 
@@ -401,12 +494,16 @@ class SofaScoreClient:
         if not attributes:
             return None
 
-        overviews = attributes.get("playerAttributeOverviews", [])
-        if not isinstance(overviews, list) or not overviews:
-            return None
+        overviews: list[dict[str, Any]] = []
+        for overview_key in ("playerAttributeOverviews", "averageAttributeOverviews"):
+            value = attributes.get(overview_key, [])
+            if isinstance(value, list):
+                overviews.extend(
+                    overview for overview in value if isinstance(overview, dict)
+                )
 
         for overview in overviews:
-            if isinstance(overview, dict) and overview.get("yearShift") == 0:
+            if overview.get("yearShift") == 0:
                 return overview
 
         return None
@@ -513,6 +610,17 @@ class SofaScoreClient:
             return float(value)
         except (TypeError, ValueError):
             return None
+
+    @staticmethod
+    def is_sofascore_connection_error(error: Exception) -> bool:
+        error_name = type(error).__name__
+        error_text = str(error)
+        return (
+            error_name in {"TargetClosedError", "TimeoutError"}
+            or "NoneType' object has no attribute 'goto" in error_text
+            or "Failed to fetch" in error_text
+            or "BrowserType.launch" in error_text
+        )
 
     @staticmethod
     def get_player_ids(
